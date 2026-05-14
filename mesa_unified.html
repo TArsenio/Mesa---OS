@@ -2466,16 +2466,18 @@ function catName(id){return(CATS.find(c=>c.id===id)||CATS[5]).name;}
 let MENU=[
   {id:1,name:'Hookah',price:60.00,cat:'hookah'},
   {id:2,name:'Hookah Refill',price:15.00,cat:'hookah'},
-  {id:3,name:'FLOW Water 500mL',price:5.00,cat:'water'},
-  {id:4,name:'Soda',price:3.50,cat:'soft'},
+  {id:3,name:'FLOW Water 500mL',price:6.00,cat:'water'},
+  {id:4,name:'Soda',price:4.50,cat:'soft'},
   {id:5,name:'Chai Tea',price:5.00,cat:'soft'},
   {id:14,name:'Juice (Pineapple, Cranberry) - Complimentary',price:0.00,cat:'soft'},
   {id:6,name:'SOJU',price:30.00,cat:'spirits'},
-  {id:16,name:'Yozu Sake',price:40.00,cat:'spirits'},
   {id:7,name:'Red Wine (Cabernet - Merlot)',price:20.00,cat:'wine'},
   {id:8,name:'White Wine (Pinot Grigio)',price:20.00,cat:'wine'},
   {id:10,name:'Tequila',price:350.00,cat:'spirits'},
   {id:11,name:'Corking Fee',price:25.00,cat:'corking'},
+  {id:17,name:'Beer',price:10.00,cat:'soft'},
+  {id:18,name:'Sparkling Water (330mL)',price:8.00,cat:'water'},
+  {id:19,name:'Sake (300mL)',price:40.00,cat:'spirits'},
 ];
 let nextMenuId=15,editingMenuId=null,filterCat='all';
 
@@ -4254,7 +4256,6 @@ var DEFAULT_POS_INVENTORY = DEFAULT_POS_INVENTORY || [
   {id:109, menuId:14, name:'Juice (Pineapple)',                   cat:'soft',    qty:6,  unit:'bottles',min:2},
   {id:110, menuId:14, name:'Juice (Cranberry)',                   cat:'soft',    qty:6,  unit:'bottles',min:2},
   {id:111, menuId:6,  name:'SOJU',                                cat:'spirits', qty:4,  unit:'bottles',min:1},
-  {id:112, menuId:16, name:'Yozu Sake',                           cat:'spirits', qty:4,  unit:'bottles',min:1},
   {id:113, menuId:7,  name:'Red Wine (Cabernet - Merlot)',        cat:'wine',    qty:4,  unit:'bottles',min:1},
   {id:114, menuId:8,  name:'White Wine (Pinot Grigio)',           cat:'wine',    qty:4,  unit:'bottles',min:1},
   {id:115, menuId:10, name:'Tequila',                             cat:'spirits', qty:2,  unit:'bottles',min:1},
